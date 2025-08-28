@@ -44,7 +44,7 @@ Dashboard para visualizar, crear y cancelar citas con:
 ## 🛠️ Requisitos
 - PHP 8.2+
 - Composer
-- Node 22+
+- Node 20+
 - (Sin base de datos, todo es LocalStorage)
 
 ---
